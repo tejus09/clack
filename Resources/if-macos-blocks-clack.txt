@@ -1,0 +1,9 @@
+macOS blocks apps from makers who do not pay for an Apple developer account. Clack is one of them.
+You only need to do this once.
+
+1. Drag Clack into Applications.
+2. Open Clack. macOS says it is blocked. Click Done.
+3. Open System Settings, then Privacy & Security.
+4. Scroll down. Next to Clack, click Open Anyway.
+
+Clack is open source, so anyone can read the code or build it themselves.
