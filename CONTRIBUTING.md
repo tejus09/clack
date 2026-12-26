@@ -48,7 +48,7 @@ To undo this, delete it in Keychain Access.
 
 ## Make a release
 
-1. Change `CFBundleShortVersionString` in `Resources/Info.plist`.
+1. Change `CFBundleShortVersionString` in `Resources/Info.plist`, and add 1 to `CFBundleVersion`.
 2. Run `bash test.sh --panel`.
 3. Run `bash build.sh --dmg`.
 4. Create a GitHub release and attach the file from `dist`.
