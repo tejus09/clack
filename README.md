@@ -8,7 +8,9 @@ A tiny, free, open source clipboard manager for Mac.
 
 [**Download Clack**](../../releases/latest) (free, under 1 MB)
 
-<a href="docs/clack-demo.mp4"><img src="docs/images/video.png" width="720" alt="Play the 10-second video: copy three things, hold Shift-Command, tap V three times, let go, and the first one is pasted"></a>
+<img src="docs/images/demo.gif" width="720" alt="Silent 10-second demo: copy three things, hold Shift and Command, tap V three times, let go, and the first one is pasted">
+
+[Download this video with sound](docs/clack-demo.mp4?raw=true) (10 seconds, under 1 MB)
 
 </div>
 
