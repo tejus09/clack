@@ -8,7 +8,7 @@ A tiny, free, open source clipboard manager for Mac.
 
 [**Download Clack**](../../releases/latest) (free, under 1 MB)
 
-<img src="docs/images/panel.png" width="560" alt="The Clack window: a search box above a list of recently copied text, shown as keyboard keys">
+<a href="docs/clack-demo.mp4"><img src="docs/images/video.png" width="720" alt="Play the 10-second video: copy three things, hold Shift-Command, tap V three times, let go, and the first one is pasted"></a>
 
 </div>
 
@@ -48,6 +48,8 @@ Needs macOS 14 or newer. Works on Apple silicon and Intel.
 | Close | **Esc** |
 
 Forget all of this? Click the keyboard icon in your menu bar.
+
+<img src="docs/images/panel.png" width="560" alt="The Clack window: a search box above a list of recently copied text, shown as keyboard keys">
 
 ## Why you might like it
 
