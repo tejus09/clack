@@ -30,8 +30,9 @@ CONF
 /usr/bin/openssl rand -hex 24 > "$DIR/pass"
 /usr/bin/openssl pkcs12 -export -name "$NAME" -inkey "$DIR/key.pem" -in "$DIR/cert.pem" \
     -out "$DIR/cert.p12" -passout "file:$DIR/pass"
-# -x: the private key cannot be exported again. No program may use it without asking, so macOS
-# asks at each build. Otherwise any program could sign itself as Clack and get its permission.
+# -x: the private key cannot be exported again. -T "": no program may use it without asking, not
+# even Apple's `security` tool, so macOS asks at each build. Otherwise any program could sign
+# itself as Clack and get its permission.
 security import "$DIR/cert.p12" -k "$HOME/Library/Keychains/login.keychain-db" \
-    -P "$(cat "$DIR/pass")" -x
+    -P "$(cat "$DIR/pass")" -x -T ""
 echo "Created \"$NAME\"."
